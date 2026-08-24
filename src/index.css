@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-ink;
+  }
+  :focus-visible {
+    outline: 2px solid #C13B2E;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Signature element: a marigold "phool mala" garland rendered as a
+     repeating scalloped border. Used to open/close key sections instead
+     of a generic divider line, echoing garlands strung above doorways
+     in Nepal. */
+  .garland {
+    height: 14px;
+    background-image: radial-gradient(circle at 7px 7px, #E4A83B 6px, transparent 6.5px),
+      radial-gradient(circle at 7px 7px, #C98D24 2.2px, transparent 2.7px);
+    background-size: 22px 14px;
+    background-repeat: repeat-x;
+    background-position: center;
+    opacity: 0.9;
+  }
+  .garland-tight {
+    height: 10px;
+    background-image: radial-gradient(circle at 5px 5px, #E4A83B 4.4px, transparent 4.9px),
+      radial-gradient(circle at 5px 5px, #C98D24 1.6px, transparent 2px);
+    background-size: 15px 10px;
+    background-repeat: repeat-x;
+    background-position: center;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-sindoor px-6 py-3 font-semibold shadow-card transition-colors hover:bg-sindoor-dark active:bg-sindoor-dark;
+    color: #FFFDF8;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-ink px-6 py-3 font-semibold text-ink transition-colors hover:bg-ink hover:text-rice;
+  }
+  .btn-whatsapp {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-pine px-5 py-2.5 font-semibold text-white shadow-card transition-colors hover:bg-pine-dark;
+  }
+  .card {
+    @apply rounded-xl2 bg-rice-card shadow-card border border-rice-line;
+  }
+  .section {
+    @apply mx-auto max-w-6xl px-5 sm:px-6 lg:px-8;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-sindoor;
+  }
+  .input {
+    @apply w-full rounded-lg border border-rice-line bg-rice-card px-4 py-2.5 text-ink placeholder:text-ink-soft/60 focus:border-sindoor outline-none transition-colors;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-ink-soft;
+  }
+}
