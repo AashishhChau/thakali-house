@@ -89,6 +89,14 @@ thakali-house/
 └── vite.config.js                 # Vite React plugin configuration
 ```
 
+# Thakali House
+
+🌐 **Live Demo:** [Authentic Nepali Restaurant in Kathmandu | Thakali House](https://thakali-house.netlify.app/)
+
+Thakali House is a responsive, frontend-only restaurant website built for a fictional Nepali restaurant in Kathmandu. Users can explore Nepali dishes, view detailed food information, add items to a cart, simulate an online order, request a table reservation, read customer reviews, and access restaurant contact and location details.
+
+**Note:** This is a portfolio project. It uses local static data through a mock API and does not connect to a production backend or process real orders or payments.
+
 ## Installation & Setup
 
 ### 1. Clone the repository
